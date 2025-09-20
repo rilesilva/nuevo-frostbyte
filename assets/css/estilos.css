@@ -1,0 +1,73 @@
+/* Estilos para el cuerpo de la página */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Estilos para la tarjeta */
+.card-report {
+    border-radius: 30px;
+    width: 350px; /* Ancho de ejemplo */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-report-header{
+    display: block; 
+    color: #FFFFFF; 
+    background-color: #192D6B; 
+    border-radius: 30px 30px 0 0 !important;
+    padding: 10px;
+    text-align: center;
+}
+
+.card-body-temperature {
+    padding: 0.8rem;
+    text-align: center;
+}
+
+.card-temperature {
+    background-color: #cccfd4; 
+    border-radius: 10px; 
+    padding: 5px;
+    margin: 10px;
+}
+
+.text-card-temperature {
+    font-size: 21px;
+    font-weight: 700;
+    font-family: 'Work Sans', sans-serif;
+}
+
+.text-temperature {
+    font-weight: 600;
+    display: inline-flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.body-temperature {
+    color: #021244;
+    font-size: 40px;
+    font-family: 'Work Sans', sans-serif;
+    padding: 5px;
+    position: relative;
+    font-weight: 600;
+}
+
+.degrees{
+    margin-left: 2px;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.card-date {
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+}
